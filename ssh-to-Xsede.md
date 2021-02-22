@@ -6,8 +6,8 @@ In order to connect to the computers on Xsede, we will mainly be using ssh, or s
 
 Here change "your_username" to your actually user name. Type "yes" if you are asked about being sure to connect. Then, you will be prompted to your password, which is one you created when you were creating your Xsede account.
 
-`Please login to this system using your XSEDE username and password:
-password:`
+`Please login to this system using your XSEDE username and password:`
+`password:`
 
 Type your password. You should have your DUO on your mobile device by now. Then type "1" and enter for authentication with DUO, and open the DUO app to approve. You will see something like:
 
