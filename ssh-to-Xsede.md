@@ -15,7 +15,8 @@ Type your password. You should have your DUO on your mobile device by now. Then 
 
 Now you are in the system, but only on the login nodes, not the computing nodes. So you still need to get to the specific servers where you have your allocations. Simply do:
 
-`$ gsissh bridges`
+`$ gsissh bridges2`
 
 Bridges is a section within Xsede where GBI's allocations are situated at. This is also composed of several parts, mainly computing and storage servers. Next we will look at how to access our scratch space. 
+
 
