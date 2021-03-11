@@ -16,7 +16,21 @@ Likewise, you can transfer files from Xsede to you local computer:
 
 `$ scp -P 2222 your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_with_Data your_local_directory`
 
-You will prompted to your password and authentification through duo as if you are logging in. scp is not great for larger files (>5GB). The reason for this is, scp cannot pick up where it left off if your connection is lost. So you might end up up/downloading same files over and over again. This is not very optimal especially if your connection is not stable. For larger files check out rsync:
+You will be prompted to your password and authentification through duo as if you are logging in. You can transfer whole folders or files with scp. For specific files you can do:
+
+`$ scp -P 2222 directory_on_local_computer/**file_name** your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_to_transfer`
+
+Likewise, you can transfer files from Xsede to you local computer:
+
+`$ scp -P 2222 your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_with_Data/**file_name** your_local_directory`
+
+You can also use wild cards "*" for transferring a specific type of data, such as files that start with say "GBI" like this:
+
+`$ scp -P 2222 your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_with_Data/GBI* your_local_directory`
+
+For more information on wild cards, refer to [here](https://www.tecmint.com/use-wildcards-to-match-filenames-in-linux/).
+
+scp is not great for larger files (>5GB). The reason for this is, scp cannot pick up where it left off if your connection is lost. So you might end up up/downloading same files over and over again. This is not very optimal especially if your connection is not stable. For larger files check out rsync:
 
 ## rsync
 
