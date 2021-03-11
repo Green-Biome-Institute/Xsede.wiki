@@ -16,7 +16,7 @@ Likewise, you can transfer files from Xsede to you local computer:
 
 `$ scp -P 2222 your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_with_Data your_local_directory`
 
-You will be prompted to your password and authentification through duo as if you are logging in. You can transfer whole folders or files with scp. For specific files you can do:
+You will be prompted to your password and authentication through duo as if you are logging in. You can transfer whole folders or files with scp. For specific files you can do:
 
 `$ scp -P 2222 directory_on_local_computer/**file_name** your_xsede_userName@data.bridges2.psc.edu:directory_on_xsede_to_transfer`
 
@@ -44,7 +44,7 @@ To transfer file from Xsede, do:
 
 When I was doing this, rsync did not work with my Xsede password. Instead I needed to create an account with PSC directly [here](https://apr.psc.edu/enter_info). With this new password, you can enter it when prompted for rsync and voila!
 
-With rsync you will not see the progress as you would with scp, but your files are transferring, trust me! But if you don't, you can always go to the directory where you are putitng your files and check the status. 
+With rsync you will not see the progress as you would with scp, but your files are transferring, trust me! But if you don't, you can always go to the directory where you are putting your files and check the status. 
 
 
 
